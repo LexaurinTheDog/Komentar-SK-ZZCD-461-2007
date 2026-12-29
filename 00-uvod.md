@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vychádza z konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) účinného od **1. 9. 2018**, ktoré je ku dňu spracovania (19. 12. 2026) aktuálnym znením; budúce znenie nie je na Slov-Lexe evidované. Obsahuje doslovné znenie a vecný výklad každého ustanovenia. Judikatúra nie je súčasťou tejto verzie.
+Komentár vychádza z konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) účinného od **1. 9. 2018**, ktoré je ku dňu spracovania (19. 12. 2026) aktuálnym znením; budúce znenie nie je na Slov-Lexe evidované. Obsahuje doslovné znenie a vecný výklad každého ustanovenia. Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).
 
 ## Základné údaje
 

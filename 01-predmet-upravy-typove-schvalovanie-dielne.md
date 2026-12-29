@@ -48,6 +48,11 @@ Odsek 2 vylučuje z povinnosti vozidlá používané na prepravy uvedené v čl�
 
 Príklad: Dopravca prevádzkujúci cestnú nákladnú dopravu nakúpi nové ťahače. Pred ich nasadením musí dať v registrovanej dielni nainštalovať typovo schválené záznamové zariadenie a jeho vodiči musia mať kartu vodiča podľa § 7. Ak by konkrétne vozidlo slúžilo výlučne na prepravu, ktorú nariadenie vyníma, povinnosť podľa odseku 1 sa naň nevzťahuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1SVs/2/2022](https://obcan.justice.sk/content/public/item/40d02d9c-228e-4ed3-964f-755cbe343188) — 11. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1SVs-2-2022.md)
+  > „Uvedená zmena nariadením č. 2020/1054 sa s účinnosťou od 20. augusta 2020 automaticky premietla aj do ustanovenia § 2 ods. 2 zákona č. 461/2007 Z. z., v zmysle ktorého sú vozidlá všetkých kategórií uvedených v článku 13 ods. 1 nariadenia č. 561/2006 oslobodené od povinnosti byť vybavené tachografom, t. j. aj vozidlá používané na dodávku transportného betónu [písm. r) čl. 13 ods. 1 nariadenia č. 561/2006].“
+
 ### § 3 — Typové schvaľovanie ES
 
 **Znenie predpisu:**
